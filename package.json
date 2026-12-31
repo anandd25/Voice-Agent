@@ -1,0 +1,21 @@
+{
+  "name": "call-interpreter",
+  "version": "1.0.0",
+  "description": "Live two-way phone interpreter built on Twilio Conversation Relay",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "simulate": "node scripts/simulate.js"
+  },
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "dotenv": "^17.0.0",
+    "express": "^5.0.0",
+    "openai": "^6.0.0",
+    "twilio": "^5.0.0",
+    "ws": "^8.0.0"
+  }
+}
